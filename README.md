@@ -88,7 +88,7 @@ Output: `study_logs/test_{TEST_ID}_{model}/` for each model.
 ```
 LMOC/
 ├── src/
-│   ├── config.py           # All run parameters, prompts, paths — the only knob
+│   ├── config.py           # All run parameters, prompts, paths 
 │   ├── img_eval.py         # Image probe
 │   ├── quiz.py             # Core: 10 guesses + 2 RSPP judgments
 │   ├── test.py             # Wrapper: 3 quizzes = 1 test
