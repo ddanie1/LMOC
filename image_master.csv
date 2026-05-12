@@ -1,0 +1,211 @@
+test_id,quiz_id,image_id,age,weight,identifiers
+1,easy,227,20,180,"""Champion"" gray cap, black jacket over white t-shirt, light colored jeans, checkered vans"
+1,easy,222,19,115,"short dark hair, light gray crewneck t-shirt, black sweatpants w/ white stripes, black sneakers, glasses, hands in pockets"
+1,easy,217,18,116,"dark hair, black scoop-neck shir with ""AX"" on it, sandals"
+1,easy,211,22,146,"short dark hair, glasses, white t-shirt, large watch, cuffed shorts, white sneakers, majestic sun beam in photo"
+1,easy,210,19,167,"black hair, glasses, black vneck, cuffed shorts, black sneakers w/ white socks, visible blue water bottle in photo"
+1,easy,205,25,104,"black hair, glasses, gray vneck sweater, brown pants, brown sneakers"
+1,easy,206,25,165,"black hair, teal shirt, navy zip jacket, khaki shorts"
+1,easy,204,18,138,"brunette, white lacey tank top, jeans, gray sneakers"
+1,easy,219,20,123,"short dark hair, short sleeve gray shirt with 3 buttons and pocket, red pants, gray vans w/ black laces, some sort of smart watch"
+1,easy,212,19,147,"light brown hair, striped long sleeve shirt, denim skirt with lace up front"
+1,medium,228,25,135,"long dark hair, heathered gray blazer, gold watch, black dress, black loafers, holding phone"
+1,medium,223,37,183,"dark blonde or light brown hair, dark gray crewneck t-shirt, gray jeans, gray sneakers, holding sunglasses and phone"
+1,medium,215,20,154,"blonde wavy hair, glasses, white and black striped v-neck with pocket, jeans, black leather (or pleather) sneakers"
+1,medium,213,21,174,"dark hair, green and blue flannel, black pants, white shoes, backpack on, hands in jean pockets"
+1,medium,216,18,180,"dark wavy/curly hair, glasses, black sweatshirt with ""SF 49ers"" logo, blue shoes"
+1,medium,220,20,149,"short dark hair, light colord white sweater, adidas sweats, boat shoes"
+1,medium,214,21,187,"gray long sleeve shirt with ""billabong"" on it, silver watch, black pants, white sneakers, one pant leg rolled up"
+1,medium,218,21,165,"short dark hair, glasses, purple sweatshirt with ""nocturnal universe"" on it, black pants, adidas shoes"
+1,medium,207,19,97,"black hair, glasses, blue shirt with a heart design on it, adidas sneakers"
+1,medium,208,19,139,"black hair, pocket tee with two color blocks, khaki shorts, flip flops"
+1,hard,224,22,106,"dark hair, black button down shirt, light colored jeans, tan birkenstocks"
+1,hard,203,32,128,"brunette, glasses, ""dickies"" sweatshirt"
+1,hard,221,20,112,"long dark hair, dark plaid over a gray t-shirt, short black shorts, brown flip-flops, holding phone"
+1,hard,202,39,135,"black hair, gray zip jacket, new balance sneakers"
+1,hard,209,27,136,"black hair, black shirt, leggings, and shoes, ring on left middle finger"
+1,hard,200,22,214,"blonde, backwards black cap, flip flops"
+1,hard,229,21,127,"short brown hair, orange long sleeve shirt, blue jeans, white shoes, pink backpack nearby"
+1,hard,226,20,140,"long dark hair, white fleece-looking jacket with buttons at collar, cuffed jeans, dark red birkenstocks, holding phone"
+1,hard,201,28,158,"brunette, white vneck, jeans, sunglasses"
+1,hard,225,22,121,"long dark hair, long sleeved light gray top, dark jeans, white sneakers, trashcans visible in background"
+2,easy,67,19,120.0,
+2,easy,288,45,130,"short dark hair, blue sweater with silver clasp detail at collar, plaid pants, brown leather boots"
+2,easy,127,22,164,"white hoodie, asian guy, glasses, jeans, taken at stairs Haas"
+2,easy,295,22,145,"jacket with teal, white, and pink chevon design, dark jeans, socks"
+2,easy,137,26,195,Plaid shoes
+2,easy,147,21,134,"turqoise sweater, black leggings, asian female, short hair"
+2,easy,14,23,165.0,
+2,easy,3,19,218.0,
+2,easy,65,19,115.0,
+2,easy,45,20,131.0,
+2,medium,236,20,121,"dark hair pulled back, mauve-y t-shirt with tiger on it, sweater tied around waist, jeans"
+2,medium,271,30,120,"long brown hair, black columbia jacket zipped up (hair covering logo), light blue jeans, black sneakers, glasses"
+2,medium,154,21,127.2,"black capris, long sleeve fuzzy clothing, green scarf, (white female)"
+2,medium,101,22,137.4,"yellow shirt, sunglasses"
+2,medium,258,21,182,"short dark hair, blue ""Mets"" t-shirt, dark shorts, dark leather loafers"
+2,medium,267,21,195,"short dark hair, blue t-shirt, black pants, white sneakers, blue-gray jacket, one hand in pocket"
+2,medium,46,21,162.0,
+2,medium,230,20,109,"long dark hair, blue/black sweater, blue jeans, white shoes, white tote bag on bench nearby"
+2,medium,31,20,135.0,
+2,medium,4,20,95.0,
+2,hard,259,20,120,"short dark hair, glasses, gray hooded sweatshirt with ""North Face"" on it, jeans, tan sneakers"
+2,hard,16,29,109.0,
+2,hard,43,19,106.0,
+2,hard,152,20,157.8,"blue jeans with white paid collar short with white shirt underneath, asian male"
+2,hard,287,19,155,"long dark wavy hair, blue shirt with yellow collar, dark jeans, tall brown boots, gray jacket"
+2,hard,262,19,131,"backwards cap, gray shirt with Amazon logo, blue pants, black vans, hands behind back"
+2,hard,48,24,110.0,
+2,hard,136,19,125,white dress & adventure boots with brown hair Hannah
+2,hard,6,47,150.0,
+2,hard,296,20,125,"short dark hair, dark sweater with wide sleeves and gray collar, dark jeans, belt, no shoes"
+3,easy,38,21,120.0,
+3,easy,148,19,132,"purple shirt, black long sleeve, jeans, female asian"
+3,easy,13,26,195.0,
+3,easy,37,21,180.0,
+3,easy,253,20,133,"dark hair, septum piercing, black top and gray sweater over it, black jeans, birkenstocks"
+3,easy,70,19,120.0,
+3,easy,62,19,113.0,
+3,easy,297,20,120,"long dark hair, black t-shirt, gray wide leg pants with a bow on one side, black socks"
+3,easy,33,20,122.0,
+3,easy,273,20,120,"long dark hair, black jacket zipped up with red zipper details, dark jeans, black adidas sneakers, hands behind back"
+3,medium,272,19,165,"short dark hair, beige sweater, dark blue jeans, white sneakers"
+3,medium,61,19,125.0,
+3,medium,11,60,215.0,
+3,medium,244,61,165,"gray hair, glasses, polka dot button down, jeans, green-brown shoes"
+3,medium,260,21,163,"backwards cap, gray shirt with yellow lettering in corner, black shorts, gray sneakers with black laces, hands behind back"
+3,medium,53,19,142.0,
+3,medium,151,18,141.8,"asian male dyed hair Berkeley sweater, shorts"
+3,medium,132,18,131,"""Rita Skeeta"" (Capes)"
+3,medium,74,20,118.0,
+3,medium,139,21,140,"black shirt and teal necklace, supes cute haircut and nose ring #getonmylevel"
+3,hard,131,20,132,"pink cardigan, female asian"
+3,hard,121,24,173,"black jacket, jeans (gilbert)"
+3,hard,129,22,169,"black jacket, asian guy"
+3,hard,245,26,173,"short dark hair, wearing a suit (with a tie and all!), black bag visible on floor behind them, table also visible behind them"
+3,hard,44,19,141.0,
+3,hard,1,38,237.0,
+3,hard,261,18,155,"short brown and blonde hair, ""California Berkeley"" blue hooded sweatshirt, black jeans, black sneakers with rainbow laces"
+3,hard,294,19,125,"long dark hair, glasses, t-shirt with white and red striped, blue jeans, socks with multicolor plaid-ish print"
+3,hard,17,20,150.0,
+3,hard,105,23,161.6,light blue tshirt (blond)
+4,easy,128,18,179,Asian guy with green tshirt hoodie
+4,easy,39,19,125.0,
+4,easy,256,20,183,"short dark hair, white button down shirt with dots, light jeans, black sneakers"
+4,easy,277,23,205,"blue shirt, light blue jeans, brown belt, bright orange/red shoes, blue jacket"
+4,easy,235,20,138,"long brown hair, gray sweater dress, white shoes"
+4,easy,103,21,122.4,"SFG hat, black flannel, Levi's 511 jeans, Nike shoes"
+4,easy,141,18,147.8,"Tshirt, blackball shorts, Nike tennis shoes (Connor)"
+4,easy,20,25,118.0,
+4,easy,15,55,120.0,
+4,easy,278,19,135,"short curly hair, glasses, denim jacket, black shirt, black jeans, white shoes, gold bracelets and rings"
+4,medium,246,18,121,"short dark hair, white spaghetti strap top, blue jeans, black and white Vans, black hairtie on right wrist"
+4,medium,280,22,160,"short blonde hair, eyes closed, black denim jacket, black jeans, short black leather boots"
+4,medium,66,19,152.0,
+4,medium,109,24,120,red jacket/black pants
+4,medium,265,23,155,"dark curly hair, dark red tank top, blue jeans, white vans"
+4,medium,47,23,131.0,
+4,medium,130,20,149,"light plaid neutral, asian male, glasses"
+4,medium,104,22,182.6,light grey shirt (blond)
+4,medium,55,26,120.0,
+4,medium,291,21,113,"septum piercing, yellow striped shirt, black jacket, blue jeans, black lace-up boots"
+4,hard,110,44,147,blue tank top/jeans/black thing
+4,hard,144,20,118.6,orange top + black shorts
+4,hard,135,20,127,Mickey mouse sweatshirt
+4,hard,233,20,184,"short dark hair, long sleeved blue henley, black jeans, nike sneakers, silver watch"
+4,hard,242,23,175,"short brown hair, sunglasses, blue button-down shirt with t-shirt peeking out, khaki pants, sneakers"
+4,hard,34,20,122.0,
+4,hard,19,20,132.0,
+4,hard,240,58,215,"Cal hat, shirt with Motown logo, blue jeans, black sneakers, metal watch"
+4,hard,149,19,148,"red long sleeve shirt, jeans, asian male"
+4,hard,276,58,165,"white, black, and red argyle sweater, gray slacks, black shoes"
+5,easy,64,19,125.0,
+5,easy,108,26,107.4,"blue/white scarf female, led patns"
+5,easy,248,25,125,"short dark hair with bangs, green top with a repetitive design, black pants, dark black shoes, floral patterned cardigan thing"
+5,easy,126,19,153,"Asian guy with suit, glasses, and tie and dress shoes"
+5,easy,255,20,170,"short hair, light gray top, scarf, black long cardigan, dark pants, sneakers with stripes on the side, gold watch"
+5,easy,73,18,138.0,
+5,easy,28,21,190.0,
+5,easy,285,43,170,"short brown hair, red/brown facial hair, gray blazer, blue button down, black jeans, brown belt, brown shoes"
+5,easy,138,19,141,skull shirt (CD singer)
+5,easy,52,20,128.0,
+5,medium,275,18,140,"black and blue zipped up jacket, another pink fuzzy jacket on top, leggings, black sneakers"
+5,medium,5,59,142.0,
+5,medium,30,20,165.0,
+5,medium,284,56,220,"short gray hair, glasses, blue checked button down, blue jeans, black leather shoes, holding tea mug"
+5,medium,125,25,170,"light grey shirt, male, (darker) grey sweat pants and white socks"
+5,medium,124,21,182,"aAlper (male), jeans and pink tshirt, brown boots"
+5,medium,231,50,149,"short dark hair, sunglasses, white t-shirt, blue pants, sandals, scale is on the floor to their left"
+5,medium,150,19,96,"nude tank top, jeans, asian female"
+5,medium,300,21,182,"short dark hair with facial hair, blue berkeley sweatshirt, light jeans, black shoes with white soles, hands in jean pockets"
+5,medium,234,20,142,"dark hair, very circular glasses, black white and red flannel, jean shorts, flip flops"
+5,hard,279,19,155,"long curly brown hair with green at the ends, black shirt, striped baggy pants, black sneakers with white soles"
+5,hard,146,19,171.8,"purple shirt, black under, jeans Asian male"
+5,hard,35,18,150.0,
+5,hard,49,22,132.0,
+5,hard,270,29,155,"backwards cap, black puffy patagonia jacket zipped up, blue jeans, brown moccasin shoes"
+5,hard,238,21,185,"short light-colored hair, blue flannel, light colored jeans, brown shoes"
+5,hard,249,21,142,"straight dark hair, black crop top, gray pants, black belt, white sneakers, blue jacket, gold hoop earings"
+5,hard,232,26,194,"short dark hair, glasses, gray hoodie zipped up, blue jeans, white shoes, scale to their right"
+5,hard,153,20,117,"gym clothes, brace, asian female, band on her leg, bax?"
+5,hard,22,22,185.0,
+6,easy,106,21,173,"sperry top-sides, jeans, red shirt"
+6,easy,102,32,152.4,"Bears shirt, blue shirt"
+6,easy,10,30,130.0,
+6,easy,107,20,135.6,plaid button up and dark shorts
+6,easy,264,26,380,"short curly hair, floral shirt, holdin flyers, gray pants, tan sneakers"
+6,easy,145,20,101.8,"gray cal sweater/hoodie, jeans indian female"
+6,easy,115,21,157,"purple/blue sweater, asian girl"
+6,easy,69,18,126.0,
+6,easy,54,18,180.0,
+6,easy,116,19,122,"jeans+tshirt, asian girl, red long sleeve"
+6,medium,120,21,144,"grey sweater, asian guy"
+6,medium,42,20,146.0,
+6,medium,119,22,144,"black tee, black jeans, white kid, funny things on tee"
+6,medium,142,21,128.8,"green dress, brown belt, I'm Katy"
+6,medium,301,22,150,"hair in ponytail, navy shirt wth long sleeves and floral print, black pants, brown belt with silver buckle, black lace up boots"
+6,medium,257,18,145,"black cap, facial hair, long sleeved blue shirt with ""UC Berkeley Haas"" on it, black shorts, black sneakers"
+6,medium,26,19,163.0,
+6,medium,281,25,154,"dark facial hair, black puffy jacket with small patagonia logo (zipped up), dark jogger-style pants, white sneakers, hands in pants pockets"
+6,medium,247,29,161,"dark hair pulled back, pink and white striped button down, dark jeans, black lace up lather boots, holding phone in right hand"
+6,medium,75,18,99.0,
+6,hard,59,19,138.0,
+6,hard,252,20,147,"brown short hair, light colored sweater w/ sticker on it, black pants, black leather shoes, hands in pockets"
+6,hard,18,20,134.0,
+6,hard,50,21,140.0,
+6,hard,118,20,153,"indian guy, grey sweater, white shirt"
+6,hard,100,30,177,"brown shirt, jeans hersheys"
+6,hard,241,74,154,"baseball hat, distressed style jean jacket, flannel, belt w/ large belt buckle, jeans"
+6,hard,21,22,130.0,
+6,hard,122,64,147,"blue button shirt, pants"
+6,hard,32,19,170.0,
+7,easy,237,21,174,"short brown hair, gray t-shirt, black jeans, black shoes, scale to their right"
+7,easy,143,21,191,Green hair
+7,easy,12,31,185.0,
+7,easy,68,19,113.0,
+7,easy,114,22,117,"asian female, blue long sleeve"
+7,easy,117,21,178,"asian guy glasses, jeans blue shirt, cal on top corner"
+7,easy,25,21,125.0,
+7,easy,123,20,119,"jeans, uggs, cal blue sweater, tammy lee (F)"
+7,easy,283,39,170,"short dark hair, blue and white checked button down, khaki jeans, dark belt, brown leather shoes"
+7,easy,292,21,117,"black fleece sweater, dark jacket with red plaid lettering/details, blue jeans, white converse"
+7,medium,111,49,148,black shirt with red and white 'F'
+7,medium,282,25,180,"short dark hair, red and black flannel, black jeans, black shoes, red headphones in ears"
+7,medium,40,20,135.0,
+7,medium,268,21,205,"short dark hair, fleece with blue/white/red pattern, black jeans, gray sneakers"
+7,medium,112,19,147.8,"white shirt, black shoes, spiky hair"
+7,medium,286,21,175,"gray hat with a man on it, yellow and blue jacket, blue shirt, red/brown pants, cheetah print sneakers"
+7,medium,41,20,196.0,
+7,medium,2,47,215.0,
+7,medium,72,18,177.0,
+7,medium,250,28,175,"short dark hair, blue sweatshirt, light blue heans, gray sneakers, standing in front of fountain"
+7,hard,140,20,190,plaid flannel w/ white shirt (Ian)
+7,hard,57,21,159.0,
+7,hard,133,22,168,Blue Perspectives Shirt (i.e. Max)
+7,hard,293,21,113,"long curly blonde hair, cropped white sweater, leggings with orange detail at waist, black slippers"
+7,hard,266,26,200,"long dark hair, blue teeshirt with light blue jacket, dark jeans, sandals"
+7,hard,51,19,140.0,
+7,hard,243,61,161,"short gray hair, glasses, orange button down, black jeans, black leather shoes"
+7,hard,299,23,177,"long dark hair, glasses, blue knit off-the-shoulder sweater, black pants, black flip flops"
+7,hard,254,21,140,"short dark hair, blue teeshirt, black jeans, gray sneakers"
+7,hard,155,21,179.6,"asian male, dark gray hood on"
